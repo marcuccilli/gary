@@ -86,6 +86,7 @@ payload:
   - DOMAIN-SUFFIX,c.mjh.nz
   - DOMAIN-SUFFIX,cdn.prod.funke.video
   - DOMAIN-SUFFIX,cdn.qd.je
+  - DOMAIN-SUFFIX,cdn5.163189.xyz
   - DOMAIN-SUFFIX,cdnlivetv.tv
   - DOMAIN-SUFFIX,cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv
   - DOMAIN-SUFFIX,citynewsregional.akamaized.net
