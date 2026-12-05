@@ -187,6 +187,7 @@ payload:
   - DOMAIN-SUFFIX,iwhbfmem.fhvpnw.com
   - DOMAIN-SUFFIX,jmp2.uk
   - DOMAIN-SUFFIX,keyserver.cloudport.amagi.tv
+  - DOMAIN-SUFFIX,lb59.1xtr.icu
   - DOMAIN-SUFFIX,lgcp-xumoent-nbcnn-2b7eb.fast.nbcuni.com
   - DOMAIN-SUFFIX,linear-1071.frequency.stream
   - DOMAIN-SUFFIX,linear-1217.frequency.stream
@@ -250,6 +251,7 @@ payload:
   - DOMAIN-SUFFIX,turnerlive.akamaized.net
   - DOMAIN-SUFFIX,turnerlive.warnermediacdn.com
   - DOMAIN-SUFFIX,tv-trtworld.medya.trt.com.tr
+  - DOMAIN-SUFFIX,tv14s.xyz
   - DOMAIN-SUFFIX,tvplus-cdn.www.funke.video
   - DOMAIN-SUFFIX,twcprod-live.twc-tv.com
   - DOMAIN-SUFFIX,unified-ad-segment-cdn-ak-us-east-2.akamaized.net

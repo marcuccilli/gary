@@ -186,6 +186,7 @@ domain:ipv4.pluto.tv
 domain:iwhbfmem.fhvpnw.com
 domain:jmp2.uk
 domain:keyserver.cloudport.amagi.tv
+domain:lb59.1xtr.icu
 domain:lgcp-xumoent-nbcnn-2b7eb.fast.nbcuni.com
 domain:linear-1071.frequency.stream
 domain:linear-1217.frequency.stream
@@ -249,6 +250,7 @@ domain:tsb-mega.i9.ee
 domain:turnerlive.akamaized.net
 domain:turnerlive.warnermediacdn.com
 domain:tv-trtworld.medya.trt.com.tr
+domain:tv14s.xyz
 domain:tvplus-cdn.www.funke.video
 domain:twcprod-live.twc-tv.com
 domain:unified-ad-segment-cdn-ak-us-east-2.akamaized.net
