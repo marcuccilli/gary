@@ -79,6 +79,7 @@ payload:
   - DOMAIN-SUFFIX,amg02333-pbs-amg02333c6-lg-us-3175.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg16186-amg16186c1-amgplt0055.playout.now3.amagi.tv
+  - DOMAIN-SUFFIX,amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv
   - DOMAIN-SUFFIX,app.do
   - DOMAIN-SUFFIX,atlanticflixtv.online
   - DOMAIN-SUFFIX,aws.sessionid
@@ -160,6 +161,7 @@ payload:
   - DOMAIN-SUFFIX,dbbg0ax8bgo7d.cloudfront.net
   - DOMAIN-SUFFIX,dblg512iwb2z0.cloudfront.net
   - DOMAIN-SUFFIX,dbrb49pjoymg4.cloudfront.net
+  - DOMAIN-SUFFIX,dejatedemamadas.neospaxy.top
   - DOMAIN-SUFFIX,dh18i7whff86v.cloudfront.net
   - DOMAIN-SUFFIX,dhjd4u7ds8bgi.cloudfront.net
   - DOMAIN-SUFFIX,did3h2ysc2rkk.cloudfront.net
@@ -202,6 +204,7 @@ payload:
   - DOMAIN-SUFFIX,live.livx
   - DOMAIN-SUFFIX,live20.bozztv.com
   - DOMAIN-SUFFIX,localnow.com
+  - DOMAIN-SUFFIX,lonestar-rakuten.amagi.tv
   - DOMAIN-SUFFIX,n-2-1.eu.cdn-redge.media
   - DOMAIN-SUFFIX,naori-test.netgenx.site
   - DOMAIN-SUFFIX,news20e7hhcb.airspace-cdn.cbsivideo.com
@@ -330,6 +333,7 @@ payload:
   - IP-CIDR,79.127.223.35/32
   - IP-CIDR,79.127.243.231/32
   - IP-CIDR,79.127.248.86/32
+  - IP-CIDR,80.244.4.14/32
   - IP-CIDR,84.17.44.166/32
   - IP-CIDR,84.17.63.120/32
   - IP-CIDR,84.17.63.121/32

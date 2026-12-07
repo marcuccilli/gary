@@ -78,6 +78,7 @@ domain:amg02333-pbs-amg02333c3-lg-gb-1988.playouts.now.amagi.tv
 domain:amg02333-pbs-amg02333c6-lg-us-3175.playouts.now.amagi.tv
 domain:amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv
 domain:amg16186-amg16186c1-amgplt0055.playout.now3.amagi.tv
+domain:amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv
 domain:app.do
 domain:atlanticflixtv.online
 domain:aws.sessionid
@@ -159,6 +160,7 @@ domain:db7hpmv1jrjri.cloudfront.net
 domain:dbbg0ax8bgo7d.cloudfront.net
 domain:dblg512iwb2z0.cloudfront.net
 domain:dbrb49pjoymg4.cloudfront.net
+domain:dejatedemamadas.neospaxy.top
 domain:dh18i7whff86v.cloudfront.net
 domain:dhjd4u7ds8bgi.cloudfront.net
 domain:did3h2ysc2rkk.cloudfront.net
@@ -201,6 +203,7 @@ domain:live-uk.s4c-cdn.co.uk
 domain:live.livx
 domain:live20.bozztv.com
 domain:localnow.com
+domain:lonestar-rakuten.amagi.tv
 domain:n-2-1.eu.cdn-redge.media
 domain:naori-test.netgenx.site
 domain:news20e7hhcb.airspace-cdn.cbsivideo.com
@@ -329,6 +332,7 @@ domain:xumo-xumoent-vc-122-sjv70.fast.nbcuni.com
 79.127.223.35/32
 79.127.243.231/32
 79.127.248.86/32
+80.244.4.14/32
 84.17.44.166/32
 84.17.63.120/32
 84.17.63.121/32
