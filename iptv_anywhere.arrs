@@ -259,6 +259,7 @@ name = Gary 源
 2, sk.delivery.roku.com
 2, slh.kop.homes
 2, stream.bottledesk.net
+2, streaming.aurora.enhanced.live
 2, tgbot-sub.sharewithyou.dpdns.org
 2, tsb-mega.i9.ee
 2, turnerlive.akamaized.net
@@ -324,6 +325,8 @@ name = Gary 源
 0, 43.250.127.96/32
 0, 45.139.122.199/32
 0, 45.155.226.24/32
+0, 45.89.50.111/32
+0, 45.89.50.174/32
 0, 46.249.110.160/32
 0, 46.249.110.171/32
 0, 46.249.110.173/32

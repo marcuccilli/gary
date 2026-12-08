@@ -2,7 +2,7 @@
   "rules": [
     {
       "type": "field",
-      "outboundTag": "direct",
+      "outboundTag": "proxy",
       "domain": [
         "domain:0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com",
         "domain:168.sryze.cc",
@@ -263,6 +263,7 @@
         "domain:sk.delivery.roku.com",
         "domain:slh.kop.homes",
         "domain:stream.bottledesk.net",
+        "domain:streaming.aurora.enhanced.live",
         "domain:tgbot-sub.sharewithyou.dpdns.org",
         "domain:tsb-mega.i9.ee",
         "domain:turnerlive.akamaized.net",
@@ -330,6 +331,8 @@
         "43.250.127.96/32",
         "45.139.122.199/32",
         "45.155.226.24/32",
+        "45.89.50.111/32",
+        "45.89.50.174/32",
         "46.249.110.160/32",
         "46.249.110.171/32",
         "46.249.110.173/32",

@@ -257,6 +257,7 @@ domain:sis-global.prod.samsungtv.plus
 domain:sk.delivery.roku.com
 domain:slh.kop.homes
 domain:stream.bottledesk.net
+domain:streaming.aurora.enhanced.live
 domain:tgbot-sub.sharewithyou.dpdns.org
 domain:tsb-mega.i9.ee
 domain:turnerlive.akamaized.net
@@ -322,6 +323,8 @@ domain:xumo-xumoent-vc-122-sjv70.fast.nbcuni.com
 43.250.127.96/32
 45.139.122.199/32
 45.155.226.24/32
+45.89.50.111/32
+45.89.50.174/32
 46.249.110.160/32
 46.249.110.171/32
 46.249.110.173/32
