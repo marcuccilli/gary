@@ -131,6 +131,7 @@ payload:
   - DOMAIN-SUFFIX,d2tuyivcrvbj81.cloudfront.net
   - DOMAIN-SUFFIX,d2v2e5kw14egus.cloudfront.net
   - DOMAIN-SUFFIX,d2w9q46ikgrcwx.cloudfront.net
+  - DOMAIN-SUFFIX,d36r8jifhgsk5j.cloudfront.net
   - DOMAIN-SUFFIX,d37i8mvsaxucfl.cloudfront.net
   - DOMAIN-SUFFIX,d38d8jwr5u7ckx.cloudfront.net
   - DOMAIN-SUFFIX,d3a6p9masi26ag.cloudfront.net
@@ -311,6 +312,7 @@ payload:
   - IP-CIDR,192.142.27.8/32,no-resolve
   - IP-CIDR,192.142.27.9/32,no-resolve
   - IP-CIDR,194.76.0.50/32,no-resolve
+  - IP-CIDR,194.76.186.76/32,no-resolve
   - IP-CIDR,206.212.242.58/32,no-resolve
   - IP-CIDR,206.212.244.101/32,no-resolve
   - IP-CIDR,206.212.244.23/32,no-resolve
@@ -318,6 +320,7 @@ payload:
   - IP-CIDR,208.80.248.26/32,no-resolve
   - IP-CIDR,23.237.104.106/32,no-resolve
   - IP-CIDR,23.239.31.26/32,no-resolve
+  - IP-CIDR,31.43.191.205/32,no-resolve
   - IP-CIDR,42.118.166.112/32,no-resolve
   - IP-CIDR,42.118.166.114/32,no-resolve
   - IP-CIDR,43.250.127.174/32,no-resolve
@@ -326,6 +329,7 @@ payload:
   - IP-CIDR,45.155.226.24/32,no-resolve
   - IP-CIDR,45.89.50.111/32,no-resolve
   - IP-CIDR,45.89.50.174/32,no-resolve
+  - IP-CIDR,45.89.50.175/32,no-resolve
   - IP-CIDR,46.249.110.160/32,no-resolve
   - IP-CIDR,46.249.110.171/32,no-resolve
   - IP-CIDR,46.249.110.173/32,no-resolve
