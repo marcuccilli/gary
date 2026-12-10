@@ -8,19 +8,23 @@ payload:
   - DOMAIN-SUFFIX,4kgood.org
   - DOMAIN-SUFFIX,4kkp.k-20.xyz
   - DOMAIN-SUFFIX,52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com
+  - DOMAIN-SUFFIX,643t8a.7odxv0l067ka.net
   - DOMAIN-SUFFIX,7004081.c23s.cc
   - DOMAIN-SUFFIX,7004081.s08s.cc
   - DOMAIN-SUFFIX,7004081.w13s.cc
   - DOMAIN-SUFFIX,7004081.w18s.cc
   - DOMAIN-SUFFIX,7447975b.wurl.com
   - DOMAIN-SUFFIX,75943f25.wurl.com
+  - DOMAIN-SUFFIX,8666582.c26s.cc
   - DOMAIN-SUFFIX,89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,926e3f43.wurl.com
   - DOMAIN-SUFFIX,967d9da6.wurl.com
+  - DOMAIN-SUFFIX,986a99ca.wurl.com
   - DOMAIN-SUFFIX,99f62fea411048679ce5e233e88f2b95.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,9d3b46a9.wurl.com
   - DOMAIN-SUFFIX,9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com
+  - DOMAIN-SUFFIX,a-cdn.klowdtv.com
   - DOMAIN-SUFFIX,abc-iview-mediapackagestreams-2.akamaized.net
   - DOMAIN-SUFFIX,ads.cdn
   - DOMAIN-SUFFIX,ads.coppa
@@ -59,6 +63,7 @@ payload:
   - DOMAIN-SUFFIX,amg01076-amg01076c2-samsung-in-7056.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01076-amg01076c3-samsung-in-7063.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv
+  - DOMAIN-SUFFIX,amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01131-tracetv-amg01131c5-rlaxx-us-6616.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01131-tracetv-tracelatinaes-samsungspain-d7byg.amagi.tv
   - DOMAIN-SUFFIX,amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv
@@ -86,6 +91,7 @@ payload:
   - DOMAIN-SUFFIX,bbb-billi-xumo.otteravision.com
   - DOMAIN-SUFFIX,bbb-bowl-xumo.otteravision.com
   - DOMAIN-SUFFIX,bgdc.live
+  - DOMAIN-SUFFIX,bixdfxtj.frexdns.com
   - DOMAIN-SUFFIX,c.mjh.nz
   - DOMAIN-SUFFIX,cdn.pegasus.funkechannels.de
   - DOMAIN-SUFFIX,cdn.prod.funke.video
@@ -93,6 +99,7 @@ payload:
   - DOMAIN-SUFFIX,cdn5.163189.xyz
   - DOMAIN-SUFFIX,cdnlivetv.tv
   - DOMAIN-SUFFIX,cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv
+  - DOMAIN-SUFFIX,chunk.tvnow247.today
   - DOMAIN-SUFFIX,citynewsregional.akamaized.net
   - DOMAIN-SUFFIX,com.apple.streamingkeydelivery
   - DOMAIN-SUFFIX,d11r33s5i066xh.cloudfront.net
@@ -190,6 +197,7 @@ payload:
   - DOMAIN-SUFFIX,gvqzylrx77.execute-api.ap-southeast-2.amazonaws.com
   - DOMAIN-SUFFIX,hls-beacons-us.xumo.com
   - DOMAIN-SUFFIX,i.mjh.nz
+  - DOMAIN-SUFFIX,infinitetv.xyz
   - DOMAIN-SUFFIX,ipv4.pluto.tv
   - DOMAIN-SUFFIX,iwhbfmem.fhvpnw.com
   - DOMAIN-SUFFIX,jmp2.uk
@@ -244,6 +252,7 @@ payload:
   - DOMAIN-SUFFIX,playout.pegasus.funkechannels.de
   - DOMAIN-SUFFIX,poolc6cg1ead.airspace-cdn.cbsivideo.com
   - DOMAIN-SUFFIX,public.accessibility.describes
+  - DOMAIN-SUFFIX,qrg.akamaized.net
   - DOMAIN-SUFFIX,r.eu.cdn-redge.media
   - DOMAIN-SUFFIX,rightsboosterltd-scl-1-us.xumo.wurl.tv
   - DOMAIN-SUFFIX,royallivetv.club
@@ -330,6 +339,7 @@ payload:
   - IP-CIDR,45.89.50.111/32,no-resolve
   - IP-CIDR,45.89.50.174/32,no-resolve
   - IP-CIDR,45.89.50.175/32,no-resolve
+  - IP-CIDR,45.89.51.59/32,no-resolve
   - IP-CIDR,46.249.110.160/32,no-resolve
   - IP-CIDR,46.249.110.171/32,no-resolve
   - IP-CIDR,46.249.110.173/32,no-resolve
