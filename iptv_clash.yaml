@@ -16,6 +16,7 @@ payload:
   - DOMAIN-SUFFIX,7447975b.wurl.com
   - DOMAIN-SUFFIX,75943f25.wurl.com
   - DOMAIN-SUFFIX,8666582.c26s.cc
+  - DOMAIN-SUFFIX,86f6dc72143e8694cecb2aacb452887e.iad.linear.zype.com
   - DOMAIN-SUFFIX,89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,926e3f43.wurl.com
@@ -77,6 +78,7 @@ payload:
   - DOMAIN-SUFFIX,amg01605-amg01605c4-amgplt0016.playout.now3.amagi.tv
   - DOMAIN-SUFFIX,amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv
   - DOMAIN-SUFFIX,amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv
+  - DOMAIN-SUFFIX,amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv
   - DOMAIN-SUFFIX,amg01918-cnnus-amg01918c2-xumo-us-6436.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg02333-pbs-amg02333c10-lg-gb-3238.playouts.now.amagi.tv
@@ -93,6 +95,8 @@ payload:
   - DOMAIN-SUFFIX,bgdc.live
   - DOMAIN-SUFFIX,bixdfxtj.frexdns.com
   - DOMAIN-SUFFIX,c.mjh.nz
+  - DOMAIN-SUFFIX,cc-52950m0v2qv0p.akamaized.net
+  - DOMAIN-SUFFIX,cdn.originein.in
   - DOMAIN-SUFFIX,cdn.pegasus.funkechannels.de
   - DOMAIN-SUFFIX,cdn.prod.funke.video
   - DOMAIN-SUFFIX,cdn.qd.je
@@ -185,10 +189,12 @@ payload:
   - DOMAIN-SUFFIX,dw2m7yrngfg8c.cloudfront.net
   - DOMAIN-SUFFIX,dwamdstream102.akamaized.net
   - DOMAIN-SUFFIX,dzz957bqk62e8.cloudfront.net
+  - DOMAIN-SUFFIX,e8975o.7odxv0l067ka.net
   - DOMAIN-SUFFIX,ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,english-livebkali.cgtn.com
   - DOMAIN-SUFFIX,epg.provider.plex.tv
   - DOMAIN-SUFFIX,fast-channels.sinclairstoryline.com
+  - DOMAIN-SUFFIX,fastly.live.brightcove.com
   - DOMAIN-SUFFIX,fastopen.live
   - DOMAIN-SUFFIX,ffef67628f584802af88ab884a963471.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,freeandclear.info
@@ -214,10 +220,13 @@ payload:
   - DOMAIN-SUFFIX,live20.bozztv.com
   - DOMAIN-SUFFIX,localnow.com
   - DOMAIN-SUFFIX,lonestar-rakuten.amagi.tv
+  - DOMAIN-SUFFIX,mumbai-edge.smartplaytv.in
   - DOMAIN-SUFFIX,n-2-1.eu.cdn-redge.media
+  - DOMAIN-SUFFIX,na.linear.zype.com
   - DOMAIN-SUFFIX,naori-test.netgenx.site
   - DOMAIN-SUFFIX,news20e7hhcb.airspace-cdn.cbsivideo.com
   - DOMAIN-SUFFIX,nmx1ota.akamaized.net
+  - DOMAIN-SUFFIX,nosey-intl-1-samsungau.amagi.tv
   - DOMAIN-SUFFIX,pb-0ix3l1oxmg1fj.akamaized.net
   - DOMAIN-SUFFIX,pb-0n3n2ej0w8pl9.akamaized.net
   - DOMAIN-SUFFIX,pb-41uwb26l8gvwx.akamaized.net

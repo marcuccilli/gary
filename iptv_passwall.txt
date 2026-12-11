@@ -15,6 +15,7 @@ domain:7004081.w18s.cc
 domain:7447975b.wurl.com
 domain:75943f25.wurl.com
 domain:8666582.c26s.cc
+domain:86f6dc72143e8694cecb2aacb452887e.iad.linear.zype.com
 domain:89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com
 domain:8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com
 domain:926e3f43.wurl.com
@@ -76,6 +77,7 @@ domain:amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv
 domain:amg01605-amg01605c4-amgplt0016.playout.now3.amagi.tv
 domain:amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv
 domain:amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv
+domain:amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv
 domain:amg01918-cnnus-amg01918c2-xumo-us-6436.playouts.now.amagi.tv
 domain:amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv
 domain:amg02333-pbs-amg02333c10-lg-gb-3238.playouts.now.amagi.tv
@@ -92,6 +94,8 @@ domain:bbb-bowl-xumo.otteravision.com
 domain:bgdc.live
 domain:bixdfxtj.frexdns.com
 domain:c.mjh.nz
+domain:cc-52950m0v2qv0p.akamaized.net
+domain:cdn.originein.in
 domain:cdn.pegasus.funkechannels.de
 domain:cdn.prod.funke.video
 domain:cdn.qd.je
@@ -184,10 +188,12 @@ domain:dvnftgdlbnemm.cloudfront.net
 domain:dw2m7yrngfg8c.cloudfront.net
 domain:dwamdstream102.akamaized.net
 domain:dzz957bqk62e8.cloudfront.net
+domain:e8975o.7odxv0l067ka.net
 domain:ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com
 domain:english-livebkali.cgtn.com
 domain:epg.provider.plex.tv
 domain:fast-channels.sinclairstoryline.com
+domain:fastly.live.brightcove.com
 domain:fastopen.live
 domain:ffef67628f584802af88ab884a963471.mediatailor.us-west-2.amazonaws.com
 domain:freeandclear.info
@@ -213,10 +219,13 @@ domain:live.livx
 domain:live20.bozztv.com
 domain:localnow.com
 domain:lonestar-rakuten.amagi.tv
+domain:mumbai-edge.smartplaytv.in
 domain:n-2-1.eu.cdn-redge.media
+domain:na.linear.zype.com
 domain:naori-test.netgenx.site
 domain:news20e7hhcb.airspace-cdn.cbsivideo.com
 domain:nmx1ota.akamaized.net
+domain:nosey-intl-1-samsungau.amagi.tv
 domain:pb-0ix3l1oxmg1fj.akamaized.net
 domain:pb-0n3n2ej0w8pl9.akamaized.net
 domain:pb-41uwb26l8gvwx.akamaized.net
