@@ -34,6 +34,8 @@ payload:
   - DOMAIN-SUFFIX,ads.did
   - DOMAIN-SUFFIX,ads.dnt
   - DOMAIN-SUFFIX,ads.gdpr
+  - DOMAIN-SUFFIX,aegis-cloudfront.tubi.video
+  - DOMAIN-SUFFIX,aegis.production-public.tubi.io
   - DOMAIN-SUFFIX,aenetworks.global.transmit.live
   - DOMAIN-SUFFIX,aka-live1050.delivery.roku.com
   - DOMAIN-SUFFIX,amc-amcpresents-1-us.xumo.wurl.tv
@@ -55,6 +57,7 @@ payload:
   - DOMAIN-SUFFIX,amg00353-amg00353c55-amgplt0023.playout.now3.amagi.tv
   - DOMAIN-SUFFIX,amg00353-lionsgatestudio-hersphere-lgus-3vv9h.amagi.tv
   - DOMAIN-SUFFIX,amg00375-amg00375c7-xumo-us-10111.playouts.now.amagi.tv
+  - DOMAIN-SUFFIX,amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00451-dazn-daznringside-lgus-2f6xc.amagi.tv
   - DOMAIN-SUFFIX,amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00793-amg00793c39-vidaa-gb-7932.playouts.now.amagi.tv
@@ -74,6 +77,7 @@ payload:
   - DOMAIN-SUFFIX,amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv
   - DOMAIN-SUFFIX,amg01442-pelmorexcorp-theweathernetwork-lgca-f0v2i.amagi.tv
+  - DOMAIN-SUFFIX,amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv
   - DOMAIN-SUFFIX,amg01448-samsungin-ndtv24x7-samsungin-ad.amagi.tv
   - DOMAIN-SUFFIX,amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv
@@ -98,6 +102,7 @@ payload:
   - DOMAIN-SUFFIX,bixdfxtj.frexdns.com
   - DOMAIN-SUFFIX,c.mjh.nz
   - DOMAIN-SUFFIX,cc-52950m0v2qv0p.akamaized.net
+  - DOMAIN-SUFFIX,cdn-ue1-prod.tsv2.amagi.tv
   - DOMAIN-SUFFIX,cdn.originein.in
   - DOMAIN-SUFFIX,cdn.pegasus.funkechannels.de
   - DOMAIN-SUFFIX,cdn.prod.funke.video
@@ -107,7 +112,9 @@ payload:
   - DOMAIN-SUFFIX,cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv
   - DOMAIN-SUFFIX,chunk.tvnow247.today
   - DOMAIN-SUFFIX,citynewsregional.akamaized.net
+  - DOMAIN-SUFFIX,com.apple.hls.title
   - DOMAIN-SUFFIX,com.apple.streamingkeydelivery
+  - DOMAIN-SUFFIX,com.streamcenter.logo
   - DOMAIN-SUFFIX,d11r33s5i066xh.cloudfront.net
   - DOMAIN-SUFFIX,d12d7l9tv5dqq8.cloudfront.net
   - DOMAIN-SUFFIX,d198ro05q94rc4.cloudfront.net
@@ -193,6 +200,7 @@ payload:
   - DOMAIN-SUFFIX,dzz957bqk62e8.cloudfront.net
   - DOMAIN-SUFFIX,e8975o.7odxv0l067ka.net
   - DOMAIN-SUFFIX,ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com
+  - DOMAIN-SUFFIX,echo8k.com
   - DOMAIN-SUFFIX,edge01.cdn.omxx.net
   - DOMAIN-SUFFIX,english-livebkali.cgtn.com
   - DOMAIN-SUFFIX,epg.provider.plex.tv
@@ -219,6 +227,7 @@ payload:
   - DOMAIN-SUFFIX,linear-796.frequency.stream
   - DOMAIN-SUFFIX,linear.vevo.com
   - DOMAIN-SUFFIX,live-content-cf.xumo.com
+  - DOMAIN-SUFFIX,live-manifest.production-public.tubi.io
   - DOMAIN-SUFFIX,live-uk.s4c-cdn.co.uk
   - DOMAIN-SUFFIX,live.livx
   - DOMAIN-SUFFIX,live20.bozztv.com
@@ -233,6 +242,7 @@ payload:
   - DOMAIN-SUFFIX,na.linear.zype.com
   - DOMAIN-SUFFIX,naori-test.netgenx.site
   - DOMAIN-SUFFIX,news20e7hhcb.airspace-cdn.cbsivideo.com
+  - DOMAIN-SUFFIX,nhl-firetv.amagi.tv
   - DOMAIN-SUFFIX,nmx1ota.akamaized.net
   - DOMAIN-SUFFIX,nosey-intl-1-samsungau.amagi.tv
   - DOMAIN-SUFFIX,pb-0ix3l1oxmg1fj.akamaized.net
@@ -252,6 +262,7 @@ payload:
   - DOMAIN-SUFFIX,pb-iiczlgfysam0q.akamaized.net
   - DOMAIN-SUFFIX,pb-k71qdbyvm4gcs.akamaized.net
   - DOMAIN-SUFFIX,pb-k9ze87giq7fqf.akamaized.net
+  - DOMAIN-SUFFIX,pb-ljudrmfw5j68n.akamaized.net
   - DOMAIN-SUFFIX,pb-m89wlp8flmjzf.akamaized.net
   - DOMAIN-SUFFIX,pb-mjr9205rtv7fy.akamaized.net
   - DOMAIN-SUFFIX,pb-pskpwdav4v1e3.akamaized.net
@@ -271,6 +282,7 @@ payload:
   - DOMAIN-SUFFIX,public.accessibility.describes
   - DOMAIN-SUFFIX,qrg.akamaized.net
   - DOMAIN-SUFFIX,r.eu.cdn-redge.media
+  - DOMAIN-SUFFIX,r2.thesportsdb.com
   - DOMAIN-SUFFIX,rightsboosterltd-scl-1-us.xumo.wurl.tv
   - DOMAIN-SUFFIX,royallivetv.club
   - DOMAIN-SUFFIX,rt-glb.rttv.com
@@ -285,6 +297,7 @@ payload:
   - DOMAIN-SUFFIX,sk.delivery.roku.com
   - DOMAIN-SUFFIX,slh.kop.homes
   - DOMAIN-SUFFIX,sr-live-weigel1.akamaized.net
+  - DOMAIN-SUFFIX,static.wikia.nocookie.net
   - DOMAIN-SUFFIX,stream.bottledesk.net
   - DOMAIN-SUFFIX,streaming.aurora.enhanced.live
   - DOMAIN-SUFFIX,tgbot-sub.sharewithyou.dpdns.org
@@ -292,6 +305,7 @@ payload:
   - DOMAIN-SUFFIX,turnerlive.akamaized.net
   - DOMAIN-SUFFIX,turnerlive.warnermediacdn.com
   - DOMAIN-SUFFIX,tv-trtworld.medya.trt.com.tr
+  - DOMAIN-SUFFIX,tv.garysclub.us.ci
   - DOMAIN-SUFFIX,tv14s.xyz
   - DOMAIN-SUFFIX,tvplus-cdn.www.funke.video
   - DOMAIN-SUFFIX,tvsen6.aynaott.com
@@ -358,6 +372,7 @@ payload:
   - IP-CIDR,43.250.127.96/32,no-resolve
   - IP-CIDR,45.139.122.199/32,no-resolve
   - IP-CIDR,45.155.226.24/32,no-resolve
+  - IP-CIDR,45.158.184.212/32,no-resolve
   - IP-CIDR,45.89.50.111/32,no-resolve
   - IP-CIDR,45.89.50.174/32,no-resolve
   - IP-CIDR,45.89.50.175/32,no-resolve

@@ -33,6 +33,8 @@ domain:ads.coppa
 domain:ads.did
 domain:ads.dnt
 domain:ads.gdpr
+domain:aegis-cloudfront.tubi.video
+domain:aegis.production-public.tubi.io
 domain:aenetworks.global.transmit.live
 domain:aka-live1050.delivery.roku.com
 domain:amc-amcpresents-1-us.xumo.wurl.tv
@@ -54,6 +56,7 @@ domain:amg00276-amg00276c21-samsung-gb-5270.playouts.now.amagi.tv
 domain:amg00353-amg00353c55-amgplt0023.playout.now3.amagi.tv
 domain:amg00353-lionsgatestudio-hersphere-lgus-3vv9h.amagi.tv
 domain:amg00375-amg00375c7-xumo-us-10111.playouts.now.amagi.tv
+domain:amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv
 domain:amg00451-dazn-daznringside-lgus-2f6xc.amagi.tv
 domain:amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv
 domain:amg00793-amg00793c39-vidaa-gb-7932.playouts.now.amagi.tv
@@ -73,6 +76,7 @@ domain:amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv
 domain:amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv
 domain:amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv
 domain:amg01442-pelmorexcorp-theweathernetwork-lgca-f0v2i.amagi.tv
+domain:amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv
 domain:amg01448-samsungin-ndtv24x7-samsungin-ad.amagi.tv
 domain:amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv
 domain:amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv
@@ -97,6 +101,7 @@ domain:bgdc.live
 domain:bixdfxtj.frexdns.com
 domain:c.mjh.nz
 domain:cc-52950m0v2qv0p.akamaized.net
+domain:cdn-ue1-prod.tsv2.amagi.tv
 domain:cdn.originein.in
 domain:cdn.pegasus.funkechannels.de
 domain:cdn.prod.funke.video
@@ -106,7 +111,9 @@ domain:cdnlivetv.tv
 domain:cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv
 domain:chunk.tvnow247.today
 domain:citynewsregional.akamaized.net
+domain:com.apple.hls.title
 domain:com.apple.streamingkeydelivery
+domain:com.streamcenter.logo
 domain:d11r33s5i066xh.cloudfront.net
 domain:d12d7l9tv5dqq8.cloudfront.net
 domain:d198ro05q94rc4.cloudfront.net
@@ -192,6 +199,7 @@ domain:dwamdstream102.akamaized.net
 domain:dzz957bqk62e8.cloudfront.net
 domain:e8975o.7odxv0l067ka.net
 domain:ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com
+domain:echo8k.com
 domain:edge01.cdn.omxx.net
 domain:english-livebkali.cgtn.com
 domain:epg.provider.plex.tv
@@ -218,6 +226,7 @@ domain:linear-1217.frequency.stream
 domain:linear-796.frequency.stream
 domain:linear.vevo.com
 domain:live-content-cf.xumo.com
+domain:live-manifest.production-public.tubi.io
 domain:live-uk.s4c-cdn.co.uk
 domain:live.livx
 domain:live20.bozztv.com
@@ -232,6 +241,7 @@ domain:n-5-2.eu.cdn-redge.media
 domain:na.linear.zype.com
 domain:naori-test.netgenx.site
 domain:news20e7hhcb.airspace-cdn.cbsivideo.com
+domain:nhl-firetv.amagi.tv
 domain:nmx1ota.akamaized.net
 domain:nosey-intl-1-samsungau.amagi.tv
 domain:pb-0ix3l1oxmg1fj.akamaized.net
@@ -251,6 +261,7 @@ domain:pb-hum8cczphcrpf.akamaized.net
 domain:pb-iiczlgfysam0q.akamaized.net
 domain:pb-k71qdbyvm4gcs.akamaized.net
 domain:pb-k9ze87giq7fqf.akamaized.net
+domain:pb-ljudrmfw5j68n.akamaized.net
 domain:pb-m89wlp8flmjzf.akamaized.net
 domain:pb-mjr9205rtv7fy.akamaized.net
 domain:pb-pskpwdav4v1e3.akamaized.net
@@ -270,6 +281,7 @@ domain:poolc6cg1ead.airspace-cdn.cbsivideo.com
 domain:public.accessibility.describes
 domain:qrg.akamaized.net
 domain:r.eu.cdn-redge.media
+domain:r2.thesportsdb.com
 domain:rightsboosterltd-scl-1-us.xumo.wurl.tv
 domain:royallivetv.club
 domain:rt-glb.rttv.com
@@ -284,6 +296,7 @@ domain:sis-global.prod.samsungtv.plus
 domain:sk.delivery.roku.com
 domain:slh.kop.homes
 domain:sr-live-weigel1.akamaized.net
+domain:static.wikia.nocookie.net
 domain:stream.bottledesk.net
 domain:streaming.aurora.enhanced.live
 domain:tgbot-sub.sharewithyou.dpdns.org
@@ -291,6 +304,7 @@ domain:tsb-mega.i9.ee
 domain:turnerlive.akamaized.net
 domain:turnerlive.warnermediacdn.com
 domain:tv-trtworld.medya.trt.com.tr
+domain:tv.garysclub.us.ci
 domain:tv14s.xyz
 domain:tvplus-cdn.www.funke.video
 domain:tvsen6.aynaott.com
@@ -357,6 +371,7 @@ domain:xumo-xumoent-vc-122-sjv70.fast.nbcuni.com
 43.250.127.96/32
 45.139.122.199/32
 45.155.226.24/32
+45.158.184.212/32
 45.89.50.111/32
 45.89.50.174/32
 45.89.50.175/32
