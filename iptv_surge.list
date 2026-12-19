@@ -214,6 +214,7 @@ DOMAIN-SUFFIX,gvqzylrx77.execute-api.ap-southeast-2.amazonaws.com
 DOMAIN-SUFFIX,hls-beacons-us.xumo.com
 DOMAIN-SUFFIX,i.mjh.nz
 DOMAIN-SUFFIX,infinitetv.xyz
+DOMAIN-SUFFIX,iptvch2.com
 DOMAIN-SUFFIX,ipv4.pluto.tv
 DOMAIN-SUFFIX,iwhbfmem.fhvpnw.com
 DOMAIN-SUFFIX,jmp2.uk
@@ -322,6 +323,7 @@ DOMAIN-SUFFIX,xumo-xumoent-ch839-d5ey0.fast.nbcuni.com
 DOMAIN-SUFFIX,xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com
 DOMAIN-SUFFIX,xumo-xumoent-vc-107-xmuvk.fast.nbcuni.com
 DOMAIN-SUFFIX,xumo-xumoent-vc-122-sjv70.fast.nbcuni.com
+IP-CIDR,103.121.48.99/32,no-resolve
 IP-CIDR,103.209.129.94/32,no-resolve
 IP-CIDR,103.211.103.216/32,no-resolve
 IP-CIDR,103.211.103.238/32,no-resolve

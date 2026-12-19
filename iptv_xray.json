@@ -220,6 +220,7 @@
         "domain:hls-beacons-us.xumo.com",
         "domain:i.mjh.nz",
         "domain:infinitetv.xyz",
+        "domain:iptvch2.com",
         "domain:ipv4.pluto.tv",
         "domain:iwhbfmem.fhvpnw.com",
         "domain:jmp2.uk",
@@ -330,6 +331,7 @@
         "domain:xumo-xumoent-vc-122-sjv70.fast.nbcuni.com"
       ],
       "ip": [
+        "103.121.48.99/32",
         "103.209.129.94/32",
         "103.211.103.216/32",
         "103.211.103.238/32",
