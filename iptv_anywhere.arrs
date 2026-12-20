@@ -77,6 +77,7 @@ name = Gary 源
 2, amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv
 2, amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv
 2, amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv
+2, amg01438-ewscrippscompan-ionplus-tablo-8lmg6.amagi.tv
 2, amg01442-pelmorexcorp-theweathernetwork-lgca-f0v2i.amagi.tv
 2, amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv
 2, amg01448-samsungin-ndtv24x7-samsungin-ad.amagi.tv
@@ -104,6 +105,7 @@ name = Gary 源
 2, c.mjh.nz
 2, cc-52950m0v2qv0p.akamaized.net
 2, cdn-ue1-prod.tsv2.amagi.tv
+2, cdn-uw2-prod.tsv2.amagi.tv
 2, cdn.originein.in
 2, cdn.pegasus.funkechannels.de
 2, cdn.prod.funke.video
@@ -216,6 +218,7 @@ name = Gary 源
 2, hls-beacons-us.xumo.com
 2, i.mjh.nz
 2, infinitetv.xyz
+2, init-mi-4179564734.hls
 2, iptvch2.com
 2, ipv4.pluto.tv
 2, iwhbfmem.fhvpnw.com
@@ -227,6 +230,7 @@ name = Gary 源
 2, linear-1071.frequency.stream
 2, linear-1217.frequency.stream
 2, linear-796.frequency.stream
+2, linear-938.frequency.stream
 2, linear.vevo.com
 2, live-content-cf.xumo.com
 2, live-manifest.production-public.tubi.io
@@ -294,6 +298,21 @@ name = Gary 源
 2, s7aabb12.org
 2, s8host3.localnow.api.cms.amdvids.com
 2, samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv
+2, seg-0-144960.hls
+2, seg-0-144961.hls
+2, seg-0-144962.hls
+2, seg-0-144963.hls
+2, seg-0-144964.hls
+2, seg-0-22866.hls
+2, seg-0-22867.hls
+2, seg-0-22868.hls
+2, seg-0-22869.hls
+2, seg-0-22870.hls
+2, seg-0-25139.hls
+2, seg-0-25140.hls
+2, seg-0-25141.hls
+2, seg-0-25142.hls
+2, seg-0-25143.hls
 2, siloh-ns1.plutotv.net
 2, sis-global.prod.samsungtv.plus
 2, sk.delivery.roku.com

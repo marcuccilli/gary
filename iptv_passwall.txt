@@ -75,6 +75,7 @@ domain:amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv
 domain:amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv
 domain:amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv
 domain:amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv
+domain:amg01438-ewscrippscompan-ionplus-tablo-8lmg6.amagi.tv
 domain:amg01442-pelmorexcorp-theweathernetwork-lgca-f0v2i.amagi.tv
 domain:amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv
 domain:amg01448-samsungin-ndtv24x7-samsungin-ad.amagi.tv
@@ -102,6 +103,7 @@ domain:bixdfxtj.frexdns.com
 domain:c.mjh.nz
 domain:cc-52950m0v2qv0p.akamaized.net
 domain:cdn-ue1-prod.tsv2.amagi.tv
+domain:cdn-uw2-prod.tsv2.amagi.tv
 domain:cdn.originein.in
 domain:cdn.pegasus.funkechannels.de
 domain:cdn.prod.funke.video
@@ -214,6 +216,7 @@ domain:gvqzylrx77.execute-api.ap-southeast-2.amazonaws.com
 domain:hls-beacons-us.xumo.com
 domain:i.mjh.nz
 domain:infinitetv.xyz
+domain:init-mi-4179564734.hls
 domain:iptvch2.com
 domain:ipv4.pluto.tv
 domain:iwhbfmem.fhvpnw.com
@@ -225,6 +228,7 @@ domain:lgcp-xumoent-nbcnn-2b7eb.fast.nbcuni.com
 domain:linear-1071.frequency.stream
 domain:linear-1217.frequency.stream
 domain:linear-796.frequency.stream
+domain:linear-938.frequency.stream
 domain:linear.vevo.com
 domain:live-content-cf.xumo.com
 domain:live-manifest.production-public.tubi.io
@@ -292,6 +296,21 @@ domain:s2host5.localnow.api.cms.amdvids.com
 domain:s7aabb12.org
 domain:s8host3.localnow.api.cms.amdvids.com
 domain:samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv
+domain:seg-0-144960.hls
+domain:seg-0-144961.hls
+domain:seg-0-144962.hls
+domain:seg-0-144963.hls
+domain:seg-0-144964.hls
+domain:seg-0-22866.hls
+domain:seg-0-22867.hls
+domain:seg-0-22868.hls
+domain:seg-0-22869.hls
+domain:seg-0-22870.hls
+domain:seg-0-25139.hls
+domain:seg-0-25140.hls
+domain:seg-0-25141.hls
+domain:seg-0-25142.hls
+domain:seg-0-25143.hls
 domain:siloh-ns1.plutotv.net
 domain:sis-global.prod.samsungtv.plus
 domain:sk.delivery.roku.com

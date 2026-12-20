@@ -76,6 +76,7 @@ payload:
   - DOMAIN-SUFFIX,amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv
+  - DOMAIN-SUFFIX,amg01438-ewscrippscompan-ionplus-tablo-8lmg6.amagi.tv
   - DOMAIN-SUFFIX,amg01442-pelmorexcorp-theweathernetwork-lgca-f0v2i.amagi.tv
   - DOMAIN-SUFFIX,amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv
   - DOMAIN-SUFFIX,amg01448-samsungin-ndtv24x7-samsungin-ad.amagi.tv
@@ -103,6 +104,7 @@ payload:
   - DOMAIN-SUFFIX,c.mjh.nz
   - DOMAIN-SUFFIX,cc-52950m0v2qv0p.akamaized.net
   - DOMAIN-SUFFIX,cdn-ue1-prod.tsv2.amagi.tv
+  - DOMAIN-SUFFIX,cdn-uw2-prod.tsv2.amagi.tv
   - DOMAIN-SUFFIX,cdn.originein.in
   - DOMAIN-SUFFIX,cdn.pegasus.funkechannels.de
   - DOMAIN-SUFFIX,cdn.prod.funke.video
@@ -215,6 +217,7 @@ payload:
   - DOMAIN-SUFFIX,hls-beacons-us.xumo.com
   - DOMAIN-SUFFIX,i.mjh.nz
   - DOMAIN-SUFFIX,infinitetv.xyz
+  - DOMAIN-SUFFIX,init-mi-4179564734.hls
   - DOMAIN-SUFFIX,iptvch2.com
   - DOMAIN-SUFFIX,ipv4.pluto.tv
   - DOMAIN-SUFFIX,iwhbfmem.fhvpnw.com
@@ -226,6 +229,7 @@ payload:
   - DOMAIN-SUFFIX,linear-1071.frequency.stream
   - DOMAIN-SUFFIX,linear-1217.frequency.stream
   - DOMAIN-SUFFIX,linear-796.frequency.stream
+  - DOMAIN-SUFFIX,linear-938.frequency.stream
   - DOMAIN-SUFFIX,linear.vevo.com
   - DOMAIN-SUFFIX,live-content-cf.xumo.com
   - DOMAIN-SUFFIX,live-manifest.production-public.tubi.io
@@ -293,6 +297,21 @@ payload:
   - DOMAIN-SUFFIX,s7aabb12.org
   - DOMAIN-SUFFIX,s8host3.localnow.api.cms.amdvids.com
   - DOMAIN-SUFFIX,samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv
+  - DOMAIN-SUFFIX,seg-0-144960.hls
+  - DOMAIN-SUFFIX,seg-0-144961.hls
+  - DOMAIN-SUFFIX,seg-0-144962.hls
+  - DOMAIN-SUFFIX,seg-0-144963.hls
+  - DOMAIN-SUFFIX,seg-0-144964.hls
+  - DOMAIN-SUFFIX,seg-0-22866.hls
+  - DOMAIN-SUFFIX,seg-0-22867.hls
+  - DOMAIN-SUFFIX,seg-0-22868.hls
+  - DOMAIN-SUFFIX,seg-0-22869.hls
+  - DOMAIN-SUFFIX,seg-0-22870.hls
+  - DOMAIN-SUFFIX,seg-0-25139.hls
+  - DOMAIN-SUFFIX,seg-0-25140.hls
+  - DOMAIN-SUFFIX,seg-0-25141.hls
+  - DOMAIN-SUFFIX,seg-0-25142.hls
+  - DOMAIN-SUFFIX,seg-0-25143.hls
   - DOMAIN-SUFFIX,siloh-ns1.plutotv.net
   - DOMAIN-SUFFIX,sis-global.prod.samsungtv.plus
   - DOMAIN-SUFFIX,sk.delivery.roku.com
