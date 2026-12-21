@@ -59,6 +59,7 @@ domain:amg00375-amg00375c7-xumo-us-10111.playouts.now.amagi.tv
 domain:amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv
 domain:amg00451-dazn-daznringside-lgus-2f6xc.amagi.tv
 domain:amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv
+domain:amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv
 domain:amg00793-amg00793c39-vidaa-gb-7932.playouts.now.amagi.tv
 domain:amg00793-amg00793c42-vidaa-gb-7814.playouts.now.amagi.tv
 domain:amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv
@@ -217,6 +218,7 @@ domain:hls-beacons-us.xumo.com
 domain:i.mjh.nz
 domain:infinitetv.xyz
 domain:init-mi-4179564734.hls
+domain:iptvcat.net
 domain:iptvch2.com
 domain:ipv4.pluto.tv
 domain:iwhbfmem.fhvpnw.com
