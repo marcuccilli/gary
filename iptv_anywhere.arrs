@@ -30,6 +30,8 @@ name = Gary 源
 2, 9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com
 2, a-cdn.klowdtv.com
 2, abc-iview-mediapackagestreams-2.akamaized.net
+2, abc-news-dmd-streams-1.akamaized.net
+2, abcnews-livestreams.akamaized.net
 2, ads.cdn
 2, ads.coppa
 2, ads.did
@@ -42,6 +44,7 @@ name = Gary 源
 2, amc-amcpresents-1-us.xumo.wurl.tv
 2, amc-rushbyamc-1-us.vizio.wurl.tv
 2, amd-mediator-eolq3tk4la-uk.a.run.app
+2, amdlive-ch01-ctnd-com.akamaized.net
 2, amg00089-bellmedia-amg00089c16-lg-ca-9432.playouts.now.amagi.tv
 2, amg00089-bellmedia-amg00089c17-lg-ca-9431.playouts.now.amagi.tv
 2, amg00106-france24-france24-samsunguk-qvpp8.amagi.tv
@@ -59,6 +62,7 @@ name = Gary 源
 2, amg00353-lionsgatestudio-hersphere-lgus-3vv9h.amagi.tv
 2, amg00375-amg00375c7-xumo-us-10111.playouts.now.amagi.tv
 2, amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv
+2, amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv
 2, amg00451-dazn-daznringside-lgus-2f6xc.amagi.tv
 2, amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv
 2, amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv
@@ -80,6 +84,7 @@ name = Gary 源
 2, amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv
 2, amg01438-ewscrippscompan-ionplus-tablo-8lmg6.amagi.tv
 2, amg01442-pelmorexcorp-theweathernetwork-lgca-f0v2i.amagi.tv
+2, amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv
 2, amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv
 2, amg01448-samsungin-ndtv24x7-samsungin-ad.amagi.tv
 2, amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv
@@ -102,7 +107,9 @@ name = Gary 源
 2, bbb-billi-xumo.otteravision.com
 2, bbb-bowl-xumo.otteravision.com
 2, bgdc.live
+2, bitrate1.isml
 2, bixdfxtj.frexdns.com
+2, blacknewschannel-xumo-us.amagi.tv
 2, c.mjh.nz
 2, cc-52950m0v2qv0p.akamaized.net
 2, cdn-ue1-prod.tsv2.amagi.tv
@@ -121,6 +128,8 @@ name = Gary 源
 2, com.streamcenter.logo
 2, d11r33s5i066xh.cloudfront.net
 2, d12d7l9tv5dqq8.cloudfront.net
+2, d15aro46bnpfm8.cloudfront.net
+2, d16zzycxcd0m0r.cloudfront.net
 2, d198ro05q94rc4.cloudfront.net
 2, d19t74em32v5mc.cloudfront.net
 2, d1ak5jijks54h1.cloudfront.net
@@ -150,6 +159,7 @@ name = Gary 源
 2, d2dxg18pxtlgy0.cloudfront.net
 2, d2e1asnsl7br7b.cloudfront.net
 2, d2hdqrshyzxswl.cloudfront.net
+2, d2idp3hzkhjpih.cloudfront.net
 2, d2irko5f9gt1c5.cloudfront.net
 2, d2tf00ui4li17s.cloudfront.net
 2, d2tuyivcrvbj81.cloudfront.net
@@ -179,6 +189,7 @@ name = Gary 源
 2, d4whmvwm0rdvi.cloudfront.net
 2, d6ef3usc6d9cl.cloudfront.net
 2, d726x48n2pd5h.cloudfront.net
+2, d8975dc3.wurl.com
 2, daajvofu4yuzd.cloudfront.net
 2, dai.google.com
 2, db691j6te7mt4.cloudfront.net
@@ -203,6 +214,7 @@ name = Gary 源
 2, dwamdstream102.akamaized.net
 2, dzz957bqk62e8.cloudfront.net
 2, e8975o.7odxv0l067ka.net
+2, ebsonair.ebs.co.kr
 2, ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com
 2, echo8k.com
 2, edge01.cdn.omxx.net
@@ -235,13 +247,16 @@ name = Gary 源
 2, linear-938.frequency.stream
 2, linear.vevo.com
 2, live-content-cf.xumo.com
+2, live-gbnews.simplestreamcdn.com
 2, live-manifest.production-public.tubi.io
 2, live-uk.s4c-cdn.co.uk
+2, live.france24.com
 2, live.livx
 2, live20.bozztv.com
 2, livestream.pbskids.org
 2, localnow.com
 2, lonestar-rakuten.amagi.tv
+2, mediapackage-sky-hgtv-source.fullscreen.nz
 2, mumbai-edge.smartplaytv.in
 2, n-2-1.eu.cdn-redge.media
 2, n-2-2.eu.cdn-redge.media
@@ -250,9 +265,12 @@ name = Gary 源
 2, na.linear.zype.com
 2, naori-test.netgenx.site
 2, news20e7hhcb.airspace-cdn.cbsivideo.com
+2, nhk.lls.pbs.org
 2, nhl-firetv.amagi.tv
 2, nmx1ota.akamaized.net
 2, nosey-intl-1-samsungau.amagi.tv
+2, onair.cdn.tvchosun.com
+2, onair2.cdn.tvchosun.com
 2, pb-0ix3l1oxmg1fj.akamaized.net
 2, pb-0n3n2ej0w8pl9.akamaized.net
 2, pb-41uwb26l8gvwx.akamaized.net
@@ -289,11 +307,15 @@ name = Gary 源
 2, poolc6cg1ead.airspace-cdn.cbsivideo.com
 2, public.accessibility.describes
 2, qrg.akamaized.net
+2, qvc-amd-live.akamaized.net
 2, r.eu.cdn-redge.media
 2, r2.thesportsdb.com
+2, rcavlive-dai.akamaized.net
 2, rightsboosterltd-scl-1-us.xumo.wurl.tv
+2, rmtv.akamaized.net
 2, royallivetv.club
 2, rt-glb.rttv.com
+2, rtvelivestream.rtve.es
 2, s10host1.localnow.api.cms.amdvids.com
 2, s11host2.localnow.api.cms.amdvids.com
 2, s2host5.localnow.api.cms.amdvids.com
@@ -323,6 +345,7 @@ name = Gary 源
 2, static.wikia.nocookie.net
 2, stream.bottledesk.net
 2, streaming.aurora.enhanced.live
+2, tagesschau.akamaized.net
 2, tgbot-sub.sharewithyou.dpdns.org
 2, tsb-mega.i9.ee
 2, turnerlive.akamaized.net
@@ -335,6 +358,7 @@ name = Gary 源
 2, twcprod-live.twc-tv.com
 2, unified-ad-segment-cdn-ak-us-east-2.akamaized.net
 2, usatodaynews-samsungus-tsv2-ghkcu.amagi.tv
+2, vicetv-vicefast1-firetv.amagi.tv
 2, vs-hls-push-ww-live.akamaized.net
 2, wurlgameshownetwork.global.transmit.live
 2, www.samsung.com
