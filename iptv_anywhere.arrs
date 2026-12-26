@@ -338,6 +338,7 @@ name = Gary 源
 2, seg-0-25141.hls
 2, seg-0-25142.hls
 2, seg-0-25143.hls
+2, seg.ideal4live.dpdns.org
 2, siloh-ns1.plutotv.net
 2, sis-global.prod.samsungtv.plus
 2, sk.delivery.roku.com
@@ -412,6 +413,7 @@ name = Gary 源
 0, 206.212.244.38/32
 0, 208.80.248.26/32
 0, 23.237.104.106/32
+0, 23.237.104.27/32
 0, 23.237.132.26/32
 0, 23.239.31.26/32
 0, 31.43.191.205/32

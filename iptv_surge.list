@@ -336,6 +336,7 @@ DOMAIN-SUFFIX,seg-0-25140.hls
 DOMAIN-SUFFIX,seg-0-25141.hls
 DOMAIN-SUFFIX,seg-0-25142.hls
 DOMAIN-SUFFIX,seg-0-25143.hls
+DOMAIN-SUFFIX,seg.ideal4live.dpdns.org
 DOMAIN-SUFFIX,siloh-ns1.plutotv.net
 DOMAIN-SUFFIX,sis-global.prod.samsungtv.plus
 DOMAIN-SUFFIX,sk.delivery.roku.com
@@ -410,6 +411,7 @@ IP-CIDR,206.212.244.23/32,no-resolve
 IP-CIDR,206.212.244.38/32,no-resolve
 IP-CIDR,208.80.248.26/32,no-resolve
 IP-CIDR,23.237.104.106/32,no-resolve
+IP-CIDR,23.237.104.27/32,no-resolve
 IP-CIDR,23.237.132.26/32,no-resolve
 IP-CIDR,23.239.31.26/32,no-resolve
 IP-CIDR,31.43.191.205/32,no-resolve
